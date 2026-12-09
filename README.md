@@ -1,116 +1,197 @@
 
-<h1>Hi there, I'm <a href="https://github.com/madhusudan4321">Madhusudan Yadav</a> 👋</h1>
+<!-- ==================== INTRODUCTION ==================== -->
 
-<p>
+<h1 align="center">Madhusudan Yadav</h1>
+
+<h3 align="center">Software Developer | Full-Stack Engineer | Problem Solver</h3>
+
+<p align="center">
   <a href="https://www.linkedin.com/in/madhusudan2792">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/>
   </a>
   <a href="https://github.com/madhusudan4321">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=flat-square&logo=github&logoColor=white"/>
   </a>
   <a href="https://leetcode.com/u/Madhusudan12_yadav/">
-    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+    <img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=flat-square&logo=leetcode&logoColor=black"/>
   </a>
 </p>
 
-<br/>
+<p align="center">
+  Building software, solving problems, and exploring the engineering behind scalable applications.
+</p>
 
-## Glad to see you here!
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1200&color=58A6FF&center=true&vCenter=true&width=600&lines=Full-Stack+Development;Data+Structures+%26+Algorithms;Software+Engineering;Building+Things+That+Matter" />
+</p>
 
-Love interacting with the developer community, building applications, solving challenging problems, and learning new technologies.
+---
 
-<img align="right" width="350" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" />
+<!-- ==================== ABOUT ==================== -->
 
-### Talking about personal stuff:
+## About
 
-- 👨‍💻 I'm Madhusudan Yadav (madhusudan4321).
-- 🎓 Computer Science Engineering student at Lovely Professional University.
-- 💻 Interested in Software Engineering and Full-Stack Development.
-- 🧠 Solved 250+ problems on LeetCode.
-- 🏆 Led a team to 1st place in LPU's SIH Internal Selection – Software Category.
-- 🚀 Building applications using Next.js, Node.js and MongoDB.
-- 📚 Currently strengthening DSA, System Design, DBMS and Operating Systems.
-- ☁️ Exploring Cloud Computing, DevOps and AI integration.
-- 🌐 Portfolio: [SmokeWraith](https://smoke-wraith.vercel.app)
+<img align="right" width="300" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
+
+I am a Computer Science Engineering student at Lovely Professional University, interested in building reliable software and solving complex engineering problems.
+
+- Currently focused on Full-Stack Development.
+- 250+ problems solved on LeetCode.
+- Led a team to first place in LPU's SIH Internal Selection, Software Category.
+- Building applications with modern JavaScript technologies.
+- Strengthening Data Structures, Algorithms and System Design.
+- Exploring Cloud Computing, DevOps and AI integration.
 
 <br clear="right"/>
 
 ---
 
-## 🤝 Let's Connect!
+<!-- ==================== CONNECT ==================== -->
 
-I'm always excited to connect with fellow developers, collaborate on interesting projects, and exchange technical knowledge.
+## Connect
 
-Feel free to reach out through [LinkedIn](https://www.linkedin.com/in/madhusudan2792), connect with me on [GitHub](https://github.com/madhusudan4321), or solve problems together on [LeetCode](https://leetcode.com/u/Madhusudan12_yadav/).
-
----
-
-## 📊 Statistics
-
-<p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=madhusudan4321&theme=github-compact&hide_border=true" />
-</p>
-
-<p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=madhusudan4321&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=madhusudan4321&layout=compact&theme=github_dark&hide_border=true" />
-</p>
-
-<p align="center">
-  <img width="65%" src="https://streak-stats.demolab.com?user=madhusudan4321&theme=github-dark-blue&hide_border=true" />
-</p>
-
----
-
-## 👨‍💻 Check out what I'm currently working on
-
-- [madhusudan4321/SmokeWraith](https://github.com/madhusudan4321/SmokeWraith)
-  - 🚀 My personal developer portfolio showcasing my work, skills and projects.
-  - Built using Next.js and deployed on Vercel.
-
-- [madhusudan4321/SyncSphere](https://github.com/madhusudan4321/SyncSphere)
-  - 💬 A private social networking and real-time communication platform.
-  - Features authentication, messaging, file sharing and social interactions.
-  - Built using Next.js, Node.js, Express.js, Socket.IO and MongoDB.
-
----
-
-
-## ⭐ Featured Repositories
-
-<p align="center">
-  <a href="https://github.com/madhusudan4321/SmokeWraith">
-    <img src="https://img.shields.io/badge/SmokeWraith-Portfolio-181717?style=for-the-badge&logo=github" />
+<p>
+  <a href="https://www.linkedin.com/in/madhusudan2792">
+    <img src="https://img.shields.io/badge/LinkedIn-Madhusudan_Yadav-0A66C2?style=flat-square&logo=linkedin"/>
   </a>
-  <a href="https://github.com/madhusudan4321/SyncSphere">
-    <img src="https://img.shields.io/badge/SyncSphere-Full--Stack-181717?style=for-the-badge&logo=github" />
+  <a href="https://github.com/madhusudan4321">
+    <img src="https://img.shields.io/badge/GitHub-madhusudan4321-181717?style=flat-square&logo=github"/>
+  </a>
+  <a href="https://leetcode.com/u/Madhusudan12_yadav/">
+    <img src="https://img.shields.io/badge/LeetCode-Madhusudan12__yadav-FFA116?style=flat-square&logo=leetcode&logoColor=black"/>
   </a>
 </p>
 
 ---
 
-## 🛠️ Technologies & Tools
+<!-- ==================== TECHNOLOGIES ==================== -->
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,java,js,html,css,react,nextjs,nodejs,express,mongodb,postgres,git,github,docker,azure,vscode&perline=8" />
+## Technical Skills
+
+### Languages
+
+<p>
+  <img src="https://skillicons.dev/icons?i=cpp,java,js,c"/>
+</p>
+
+### Frontend
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind"/>
+</p>
+
+### Backend and Databases
+
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres"/>
+</p>
+
+### Development Tools and Infrastructure
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,docker,azure,linux"/>
 </p>
 
 ---
 
-## 🧠 LeetCode
+<!-- ==================== PROJECTS ==================== -->
+
+## Selected Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### SmokeWraith
+
+**Personal Developer Portfolio**
+
+A portfolio website showcasing my development journey, technical skills and projects.
+
+**Technology**
+
+Next.js
+
+<a href="https://github.com/madhusudan4321/SmokeWraith">
+  <img src="https://img.shields.io/badge/Source_Code-181717?style=flat-square&logo=github"/>
+</a>
+<a href="https://smoke-wraith.vercel.app">
+  <img src="https://img.shields.io/badge/Live_Demo-000000?style=flat-square&logo=vercel"/>
+</a>
+
+</td>
+<td width="50%" valign="top">
+
+### SyncSphere
+
+**Private Social Networking Platform**
+
+A social and communication platform focused on private interactions, real-time messaging and file sharing.
+
+**Technology**
+
+Next.js, Node.js, Express.js, Socket.IO, MongoDB
+
+<a href="https://github.com/madhusudan4321/SyncSphere">
+  <img src="https://img.shields.io/badge/Source_Code-181717?style=flat-square&logo=github"/>
+</a>
+
+</td>
+</tr>
+</table>
+
+---
+
+<!-- ==================== GITHUB ANALYTICS ==================== -->
+
+## GitHub Analytics
+
+### Contribution Activity
+
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=madhusudan4321&theme=github-compact&hide_border=true&area=true"/>
+</p>
+
+### Profile Statistics
+
+<p align="center">
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=madhusudan4321&theme=github_dark"/>
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=madhusudan4321&theme=github_dark&utcOffset=5.5"/>
+</p>
+
+### Language Distribution
+
+<p align="center">
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=madhusudan4321&theme=github_dark"/>
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=madhusudan4321&theme=github_dark"/>
+</p>
+
+---
+
+<!-- ==================== LEETCODE ==================== -->
+
+## LeetCode Analytics
 
 <p align="center">
   <a href="https://leetcode.com/u/Madhusudan12_yadav/">
-    <img src="https://leetcard.jacoblin.cool/Madhusudan12_yadav?theme=dark&font=baloo&ext=heatmap" />
+    <img width="70%" src="https://leetcard.jacoblin.cool/Madhusudan12_yadav?theme=dark&font=JetBrains%20Mono&ext=heatmap"/>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://leetcode.com/u/Madhusudan12_yadav/">
+    <img src="https://img.shields.io/badge/View_LeetCode_Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
   </a>
 </p>
 
 ---
 
+<!-- ==================== FOOTER ==================== -->
+
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=madhusudan4321&label=Profile%20Views&color=0e75b6&style=flat" />
+  <img src="https://komarev.com/ghpvc/?username=madhusudan4321&label=PROFILE+VIEWS&color=58A6FF&style=flat-square"/>
 </p>
 
 <p align="center">
-  <i>Always learning. Always building. Always improving.</i>
+  <sub>Engineering through curiosity, consistency and continuous learning.</sub>
 </p>
