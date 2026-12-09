@@ -36,7 +36,7 @@
 I am a Computer Science Engineering student at Lovely Professional University, interested in building reliable software and solving complex engineering problems.
 
 - Currently focused on Full-Stack Development.
-- 250+ problems solved on LeetCode.
+- 300+ problems solved on LeetCode.
 - Led a team to first place in LPU's SIH Internal Selection, Software Category.
 - Building applications with modern JavaScript technologies.
 - Strengthening Data Structures, Algorithms and System Design.
