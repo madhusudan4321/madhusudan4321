@@ -1,13 +1,6 @@
 <!-- ==================== ANIMATED HEADER BANNER ==================== -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:58A6FF&height=200&section=header&text=Madhusudan%20Yadav&fontSize=46&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=Full-Stack%20Developer%20%7C%20Problem%20Solver%20%7C%20Systems%20Builder&descAlignY=60&descSize=18" width="100%" alt="Madhusudan Yadav Header Banner"/>
-</p>
-
-<!-- ==================== DYNAMIC TYPING SUBTITLE ==================== -->
-<p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Building+scalable+full-stack+web+applications;300%2B+Problems+Solved+on+LeetCode;1st+Place+-+LPU+SIH+Internal+Selection+(Software);Exploring+Cloud+Computing%2C+DevOps+%26+AI+Integration" alt="Typing SVG" />
-  </a>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:58A6FF&height=200&section=header&text=Madhusudan%20Yadav&fontSize=46&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=Full-Stack%20Developer&descAlignY=60&descSize=20" width="100%" alt="Madhusudan Yadav Header Banner"/>
 </p>
 
 <!-- ==================== SOCIAL & PROFILE LINKS ==================== -->
@@ -114,10 +107,6 @@ I am a **Computer Science Engineering** student at **Lovely Professional Univers
 
 <p align="center">
   <img width="85%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=madhusudan4321&theme=github_dark" alt="GitHub Profile Details"/>
-</p>
-
-<p align="center">
-  <img width="65%" src="https://leetcard.jacoblin.cool/Madhusudan12_yadav?theme=dark&font=JetBrains%20Mono" alt="LeetCode Statistics"/>
 </p>
 
 ---
