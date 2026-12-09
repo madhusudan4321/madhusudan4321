@@ -75,14 +75,15 @@ Feel free to reach out through [LinkedIn](https://www.linkedin.com/in/madhusudan
 
 ---
 
+
 ## ⭐ Featured Repositories
 
 <p align="center">
   <a href="https://github.com/madhusudan4321/SmokeWraith">
-    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=madhusudan4321&repo=SmokeWraith&theme=github_dark&hide_border=true" />
+    <img src="https://img.shields.io/badge/SmokeWraith-Portfolio-181717?style=for-the-badge&logo=github" />
   </a>
   <a href="https://github.com/madhusudan4321/SyncSphere">
-    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=madhusudan4321&repo=SyncSphere&theme=github_dark&hide_border=true" />
+    <img src="https://img.shields.io/badge/SyncSphere-Full--Stack-181717?style=for-the-badge&logo=github" />
   </a>
 </p>
 
