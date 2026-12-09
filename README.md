@@ -21,9 +21,6 @@
   <a href="https://github.com/madhusudan4321">
     <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
-  <a href="https://leetcode.com/u/Madhusudan12_yadav/">
-    <img src="https://img.shields.io/badge/LeetCode-300%2B_Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
-  </a>
   <img src="https://komarev.com/ghpvc/?username=madhusudan4321&label=VIEWS&color=0E75B6&style=for-the-badge" alt="Profile Views"/>
 </p>
 
@@ -112,25 +109,15 @@ I am a **Computer Science Engineering** student at **Lovely Professional Univers
 
 ---
 
-<!-- ==================== GITHUB & LEETCODE ANALYTICS ==================== -->
-## 📊 Engineering Metrics
+<!-- ==================== STATISTICS ==================== -->
+## Statistics
 
 <p align="center">
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=madhusudan4321&theme=github_dark" alt="GitHub Stats"/>
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=madhusudan4321&theme=github_dark&utcOffset=5.5" alt="Productive Time"/>
+  <img width="85%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=madhusudan4321&theme=github_dark" alt="GitHub Profile Details"/>
 </p>
 
 <p align="center">
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=madhusudan4321&theme=github_dark" alt="Repos Per Language"/>
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=madhusudan4321&theme=github_dark" alt="Most Commit Language"/>
-</p>
-
-<br/>
-
-<p align="center">
-  <a href="https://leetcode.com/u/Madhusudan12_yadav/">
-    <img width="72%" src="https://leetcard.jacoblin.cool/Madhusudan12_yadav?theme=dark&font=JetBrains%20Mono&ext=heatmap" alt="LeetCode Stats"/>
-  </a>
+  <img width="65%" src="https://leetcard.jacoblin.cool/Madhusudan12_yadav?theme=dark&font=JetBrains%20Mono" alt="LeetCode Statistics"/>
 </p>
 
 ---
