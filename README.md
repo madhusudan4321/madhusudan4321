@@ -106,7 +106,7 @@ I am a **Computer Science Engineering** student at **Lovely Professional Univers
 ## Statistics
 
 <p align="center">
-  <img width="85%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=madhusudan4321&theme=github_dark" alt="GitHub Profile Details"/>
+  <img width="85%" src="./profile-summary-card-output/github_dark/0-profile-details.svg" alt="GitHub Profile Details"/>
 </p>
 
 ---
