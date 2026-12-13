@@ -30,7 +30,7 @@ I am a **Computer Science Engineering** student at **Lovely Professional Univers
 - 🏆 **Achievement:** Led a team to **1st Place** in LPU's **Smart India Hackathon (SIH) Internal Selection** (Software Category).
 - 🧠 **Problem Solving:** Solved **300+ algorithmic problems** on LeetCode, strengthening Data Structures, Algorithms, and System Design.
 - 🌱 **Currently Exploring:** Cloud Computing, DevOps workflows, and AI integration in production web apps.
-- 🌐 **Live Portfolio:** Explore my work at **[smoke-wraith.vercel.app](https://smoke-wraith.vercel.app)**
+- 🌐 **Live Portfolio:** Explore my work at **[smoke-wraith.cv](https://www.smokewraith.cv/)**
 
 <br clear="right"/>
 
@@ -76,7 +76,7 @@ I am a **Computer Science Engineering** student at **Lovely Professional Univers
         <a href="https://github.com/madhusudan4321/SmokeWraith">
           <img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source Code"/>
         </a>
-        <a href="https://smoke-wraith.vercel.app">
+        <a href="https://www.smokewraith.cv/">
           <img src="https://img.shields.io/badge/Live_Demo-58A6FF?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo"/>
         </a>
       </p>
