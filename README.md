@@ -5,7 +5,7 @@
 
 <!-- ==================== SOCIAL & PROFILE LINKS ==================== -->
 <p align="center">
-  <a href="https://smoke-wraith.vercel.app">
+  <a href="https://www.smokewraith.cv/">
     <img src="https://img.shields.io/badge/Portfolio-SmokeWraith-58A6FF?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
   </a>
   <a href="https://www.linkedin.com/in/madhusudan2792">
